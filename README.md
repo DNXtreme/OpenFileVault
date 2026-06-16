@@ -55,7 +55,7 @@ OpenFileVault is a file sharing platform that lets you upload, manage, and share
 ### Local Development
 
 ```bash
-git clone https://github.com/yourusername/openfilevault.git
+git clone https://github.com/dnxtreme/openfilevault.git
 cd openfilevault
 chmod +x setup.sh
 ./setup.sh
