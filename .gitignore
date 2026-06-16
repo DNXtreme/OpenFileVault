@@ -1,0 +1,9 @@
+storage/database.sqlite
+storage/logs/*
+uploads/*
+.env
+*.log
+.DS_Store
+.vscode/
+.idea/
+node_modules/

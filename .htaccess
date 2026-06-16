@@ -1,0 +1,9 @@
+RewriteEngine On
+
+# Redirect all requests to public directory
+RewriteRule ^$ public/ [L]
+
+# If the requested file/directory doesn't exist, route to index.php
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)$ public/index.php [QSA,L]

@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: openfilevault
+    runtime: docker
+    dockerfilePath: Dockerfile
+    envVars:
+      - key: OV_APP_KEY
+        generateValue: true
+    healthCheckPath: /

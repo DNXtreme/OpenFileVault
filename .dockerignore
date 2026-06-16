@@ -1,0 +1,11 @@
+storage/database.sqlite
+storage/logs/*
+uploads/*
+.env
+*.md
+.git
+.gitignore
+.vscode
+.idea
+node_modules
+.DS_Store
