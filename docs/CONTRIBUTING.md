@@ -15,7 +15,7 @@ Thank you for your interest in contributing to OpenFileVault!
 
 ```bash
 # Clone
-git clone https://github.com/yourusername/dropvault.git
+git clone https://github.com/dnxtreme/dropvault.git
 cd dropvault
 
 # Database
